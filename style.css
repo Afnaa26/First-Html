@@ -1,0 +1,52 @@
+*{
+    margin :0;
+    padding :0;
+    box-sizing:border-box;
+}
+:root{
+    --color-primary:#3882f6;
+
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+h1{
+    margin-bottom:20px;
+}
+.sub-text{
+   text-decoration:unerline ;
+   font-style: Italic;
+   text-align:center;
+   color:crimson;
+}
+#main-para{
+    line_height: 1.7;
+    font-size: 240p;
+
+}
+h2{
+    margin-bottom:20px;
+    font-family: "Roboto", sans-serif;
+}
+ul li{
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+ol li{
+    margin-left: 20px;
+    text-decoration: underline;
+}
+img{
+    border-radius: 20px;
+
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+nav ul{
+    text-decoration-style: none;
+    color:var(--color-text);
+    
+}
